@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Nameera! 👋
 
-<!--
-**nameerafaisal12/nameerafaisal12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an **AI Engineer at IBM** and an **MSDS student at Columbia University**. My work focuses on the intersection of data-driven problem solving and cutting-edge Generative AI. I'm passionate about building LLM-based applications that provide tangible value across diverse industries.
 
-Here are some ideas to get you started:
+### 🚀 What I Do:
+- **Generative AI:** Designing, implementing, and testing PoCs/MVPs using Large Language Models (LLMs).
+- **Collaboration:** Partnering with cross-functional teams to deliver high-impact AI solutions for global clients.
+- **Data-Driven Solutions:** Leveraging my background in Data Science from UC Berkeley to solve real-world complexities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎓 Background:
+- **Columbia University:** Master of Science in Data Science (Current).
+- **UC Berkeley:** B.A. in Data Science with a Certificate in Entrepreneurship & Technology.
+- **IBM Client Engineering:** Previously Associate AI Engineer and Data Scientist focused on industry markets.
+
+---
+### 📫 Connect with me:
+- [LinkedIn](https://www.linkedin.com/in/nameerafaisal/)
+- [IBM Website](https://www.ibm.com)
+
+*"Building GenAI PoCs that change everything."*
